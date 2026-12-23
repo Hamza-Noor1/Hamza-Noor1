@@ -1,9 +1,8 @@
-# 👋 Hi, I'm Hamza!
+# Hi, I'm Hamza!
 
-- 🎓 Currently studying Computer Programming & Analysis @ Seneca
-- 💻 Developing skills in JS, C++, React and SQL
-- 🤝 Looking to collaborate on web apps and developing software solutions
-- 🔍 Actively seeking a summer co-op or internship opportunity where I can contribute and grow.
+- Currently completing a B.Tech Degree in Software Development @ Seneca
+- Fullstack developer. My preferred stack is React, Node.js and PostgreSQL.
+- Actively seeking a summer co-op or internship opportunity where I can contribute and grow.
 
 ## 🧰 Languages and Tools
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -20,11 +19,8 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
 
 Thanks for visiting my profile! 😊 Feel free to connect with me or check back later as I add more projects and grow my skills.
-
-![Hamza's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hamza-Noor1&theme=prussian&show_icons=true)
 
